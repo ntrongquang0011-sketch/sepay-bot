@@ -1,0 +1,16 @@
+{
+  "price": {
+    "FLY88": 20000,
+    "F168": 20000,
+    "CM88": 20000,
+    "SC88": 20000,
+    "C168": 20000
+  },
+  "games": {
+    "FLY88": ["nguyeminh2912-Minhtan123-porxy", "nguyeminh2912-Minhtan123-porxy"],
+    "F168": [],
+    "CM88": [],
+    "SC88": [],
+    "C168": []
+  }
+}
